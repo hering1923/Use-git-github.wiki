@@ -1,1 +1,1 @@
-Wlcome to the Use-git-github wiki!
+Welcome to the Use-git-github wiki!
